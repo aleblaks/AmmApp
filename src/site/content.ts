@@ -642,14 +642,15 @@ const airportshiftSupport: AppPrivacy = {
   docs: {
     it: {
       title: 'Assistenza — AirportShift',
-      lastUpdated: 'Ultimo aggiornamento: 24 giugno 2026',
+      lastUpdated: 'Ultimo aggiornamento: 3 dicembre 2026',
       intro:
         "Hai bisogno di aiuto con AirportShift? Siamo qui per aiutarti. Scrivici e ti rispondiamo il prima possibile.",
       sections: [
         {
           heading: 'Come contattarci',
           paragraphs: [
-            "Per assistenza, segnalazione di problemi o suggerimenti, scrivi all'indirizzo qui sotto. Indica il modello del telefono e una breve descrizione del problema: ci aiuta a risponderti più in fretta.",
+            "Il modo più rapido è dall'app: nel menu in alto di Impostazioni trovi «Idee e suggerimenti», per proporre novità e votare quelle degli altri, e «Segnala un problema», che allega da sé il modello del telefono e la versione dell'app. Puoi seguire lo stato della tua richiesta e ricevere le risposte lì.",
+            "Se preferisci, o se il servizio non si raggiunge, scrivi all'indirizzo qui sotto con il modello del telefono e una breve descrizione del problema. Cosa viene inviato e dove finisce è spiegato nell'informativa sulla privacy, alla sezione 2.",
           ],
         },
         {
@@ -678,14 +679,15 @@ const airportshiftSupport: AppPrivacy = {
     },
     en: {
       title: 'Support — AirportShift',
-      lastUpdated: 'Last updated: 24 June 2026',
+      lastUpdated: 'Last updated: 3 December 2026',
       intro:
         'Need help with AirportShift? We’re here for you. Get in touch and we’ll reply as soon as possible.',
       sections: [
         {
           heading: 'How to reach us',
           paragraphs: [
-            'For support, bug reports, or suggestions, write to the address below. Please include your phone model and a short description of the issue: it helps us reply faster.',
+            'The quickest way is from the app: in the menu at the top of Settings you will find "Ideas and suggestions", to suggest new features and vote on other people\'s, and "Report a problem", which attaches your phone model and app version on its own. You can follow your request\'s status and receive replies there.',
+            'If you prefer, or if the service cannot be reached, write to the address below with your phone model and a short description of the issue. What is sent and where it goes is explained in the privacy policy, section 2.',
           ],
         },
         {
@@ -721,14 +723,15 @@ const balancelifeSupport: AppPrivacy = {
   docs: {
     it: {
       title: 'Assistenza — Balance Life',
-      lastUpdated: 'Ultimo aggiornamento: 24 giugno 2026',
+      lastUpdated: 'Ultimo aggiornamento: 3 dicembre 2026',
       intro:
         "Hai bisogno di aiuto con Balance Life? Siamo qui per aiutarti. Scrivici e ti rispondiamo il prima possibile.",
       sections: [
         {
           heading: 'Come contattarci',
           paragraphs: [
-            "Per assistenza, segnalazione di problemi o suggerimenti, scrivi all'indirizzo qui sotto. Indica il modello del telefono e una breve descrizione del problema: ci aiuta a risponderti più in fretta.",
+            "Il modo più rapido è dall'app: dal pulsante con l'insetto in alto nelle Impostazioni trovi «Aiuto e idee», per proporre novità e votare quelle degli altri, e «Segnala un problema», che allega da sé il modello del telefono e la versione dell'app. Puoi seguire lo stato della tua richiesta e ricevere le risposte lì.",
+            "Se preferisci, o se il servizio non si raggiunge, scrivi all'indirizzo qui sotto con il modello del telefono e una breve descrizione del problema. Cosa viene inviato e dove finisce è spiegato nell'informativa sulla privacy, alla sezione 2.",
           ],
         },
         {
@@ -752,7 +755,7 @@ const balancelifeSupport: AppPrivacy = {
             },
             {
               label: 'Perché l\'app chiede il permesso di notifiche',
-              text: 'Le notifiche servono per i promemoria, gli esami, le scadenze di animali/veicoli e per mostrare la Live Activity della sessione in corso sulla lock screen e nella Dynamic Island.',
+              text: 'Le notifiche servono per i promemoria, gli esami, le scadenze di animali/veicoli e per mostrare la Live Activity della sessione in corso sulla schermata di blocco e nella Dynamic Island. Se lo scegli, ti avvisano anche delle risposte alle tue idee e segnalazioni.',
             },
           ],
         },
@@ -765,14 +768,15 @@ const balancelifeSupport: AppPrivacy = {
     },
     en: {
       title: 'Support — Balance Life',
-      lastUpdated: 'Last updated: 24 June 2026',
+      lastUpdated: 'Last updated: 3 December 2026',
       intro:
         'Need help with Balance Life? We’re here for you. Get in touch and we’ll reply as soon as possible.',
       sections: [
         {
           heading: 'How to reach us',
           paragraphs: [
-            'For support, bug reports, or suggestions, write to the address below. Please include your phone model and a short description of the issue: it helps us reply faster.',
+            'The quickest way is from the app: from the bug button at the top of Settings you will find "Help and ideas", to suggest new features and vote on other people\'s, and "Report a problem", which attaches your phone model and app version on its own. You can follow your request\'s status and receive replies there.',
+            'If you prefer, or if the service cannot be reached, write to the address below with your phone model and a short description of the issue. What is sent and where it goes is explained in the privacy policy, section 2.',
           ],
         },
         {
@@ -796,7 +800,7 @@ const balancelifeSupport: AppPrivacy = {
             },
             {
               label: 'Why does the app ask for the notifications permission',
-              text: 'Notifications are used for reminders, exams, pet/vehicle deadlines, and to show the Live Activity for the ongoing session on the lock screen and in the Dynamic Island.',
+              text: 'Notifications are used for reminders, exams, pet/vehicle deadlines, and to show the Live Activity for the ongoing session on the lock screen and in the Dynamic Island. If you choose, they also tell you about replies to your ideas and reports.',
             },
           ],
         },
