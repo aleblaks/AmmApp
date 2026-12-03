@@ -139,7 +139,7 @@ const PAGES: Record<string, AppPage> = {
         motion: 'behind',
         shots: [{ name: 'as-qr', fallback: MockupCondividi }, { name: 'as-collega' }],
         eyebrow: { it: 'Colleghi', en: 'Colleagues' },
-        title: { it: 'Un QR.\nNiente server.', en: 'One QR.\nNo servers.' },
+        title: { it: 'Un QR.\nDa telefono a telefono.', en: 'One QR.\nPhone to phone.' },
         desc: {
           it: 'Il collega inquadra il codice e vede i tuoi turni nella sua app, per 36 ore o per sempre. Passa da “Io” al suo nome e scopri quante ore siete al lavoro insieme.',
           en: 'Your colleague scans the code and sees your shifts in their app, for 36 hours or for good. Switch from “Me” to their name and see how many hours you work together.',
@@ -479,8 +479,8 @@ const PAGES: Record<string, AppPage> = {
       { icon: 'devices_fold', art: 'bl-duo', title: { it: 'iPhone Duo', en: 'iPhone Duo' }, desc: { it: 'Aperto, l’app si dispone su due colonne: Home, Trends, Cerca, Eventi e Impostazioni, con il + che si adatta alla piega.', en: 'Unfolded, the app spreads over two columns: Home, Trends, Search, Events and Settings, with the + adapting to the fold.' } },
     ],
     privacy: {
-      title: { it: '100% offline.\n100% tuo.', en: '100% offline.\n100% yours.' },
-      desc: { it: 'Niente cloud, niente account, niente server. La tua vita resta sul tuo telefono.', en: 'No cloud, no account, no server. Your life stays on your phone.' },
+      title: { it: 'Il tuo diario\nresta tuo.', en: 'Your diary\nstays yours.' },
+      desc: { it: 'Nessun account, nessun tracciamento. Quello che registri resta sul tuo telefono, e per usare il diario non serve internet.', en: 'No account, no tracking. What you record stays on your phone, and the diary needs no internet.' },
     },
   },
 }

@@ -311,106 +311,212 @@ const balancelife: AppPrivacy = {
   packageId: 'com.aleblaks.balancelife',
   docs: {
     it: {
-      title: 'Informativa sulla Privacy — Balance Life',
-      lastUpdated: 'Ultimo aggiornamento: 23 giugno 2026',
+      title: "Informativa sulla Privacy — Balance Life",
+      lastUpdated: "Ultimo aggiornamento: 2 dicembre 2026",
       intro:
-        "Balance Life è un'app di gestione della vita quotidiana: unisce tracking delle attività, pianificazione settimanale e valutazione degli obiettivi personali. La tua privacy è una priorità: l'app funziona interamente sul tuo dispositivo e non raccoglie alcun dato personale.",
+        "Balance Life è un diario di attività che funziona sul tuo dispositivo. L'unica eccezione è Richieste e segnalazioni, la pagina da cui proponi novità e segnali problemi. Questa informativa spiega quali dati tratta l'app e, soprattutto, dove restano.",
       sections: [
         {
-          heading: 'Nessuna raccolta dati',
+          heading: "1. I dati restano sul dispositivo",
           paragraphs: [
-            "Balance Life non raccoglie, non invia e non condivide alcun dato personale. Non ci sono server: l'app non effettua alcuna connessione di rete per trasmettere i tuoi dati. Non utilizziamo strumenti di analisi, tracciamento, pubblicità o segnalazione errori di terze parti.",
+            "Tutto quello che inserisci — attività, orari, note, libri, serie, film, giochi, podcast, esercizi, turni di lavoro, obiettivi, promemoria, veicoli, animali, il tuo nome — è salvato in un database locale dentro l'app. Quei dati non vengono trasmessi a me né a nessun altro. L'app si collega a un server solo per Richieste e segnalazioni, e invia soltanto ciò che serve a quella funzione: quello che scrivi lì e, se attivi le notifiche, l'indirizzo per riceverle (sezione 2).",
+            "Non c'è un account, non serve registrarsi, non c'è alcuna analitica o tracciamento pubblicitario. L'app non profila e non crea identificatori per seguirti fra applicazioni o siti.",
+            "Se hai un Apple Watch abbinato con l'app Balance Life installata, l'iPhone gli invia un riepilogo della giornata, della settimana, dei promemoria e della sessione in corso, e l'orologio rimanda all'iPhone i comandi che dai da lì (avvia, pausa, termina, segna fatto). Lo scambio avviene direttamente fra i tuoi due dispositivi con il collegamento di sistema di Apple (WatchConnectivity), senza passare da un server di Balance Life.",
+            "Su iPhone, Balance Life tiene una copia delle tue sessioni di lavoro — solo giorno, nome del lavoro e durata, senza note né luoghi — in uno spazio del dispositivo condiviso con Conti, un'altra app dello stesso sviluppatore, così che Conti possa calcolare quanto hai guadagnato se la installi. La copia non lascia il dispositivo; se Conti non è installata resta lì senza che nessuno la legga.",
+            "Se hai attivo il backup del dispositivo (iCloud o Google), la copia dell'app rientra in quel backup insieme al resto del telefono. È gestito dal sistema operativo secondo le condizioni di Apple o Google, non da Balance Life.",
           ],
         },
         {
-          heading: 'Dove restano i tuoi dati',
+          heading: "2. Richieste e segnalazioni",
           paragraphs: [
-            'Attività, obiettivi, programmi settimanali, libreria, animali e veicoli sono salvati esclusivamente in locale, in un database sul tuo telefono. Restano sul dispositivo e non lasciano mai il telefono.',
+            "Da Impostazioni (il pulsante a forma di insetto) puoi proporre novità, segnalare problemi, votare e commentare le richieste degli altri. È l'unica parte dell'app che usa un server, e non invia niente del tuo diario. Si collega quando usi quelle pagine e, se le hai già usate, quando apri Impostazioni, per sapere se c'è una risposta nuova alle tue richieste. Se attivi le notifiche, all'apertura dell'app controlla anche che l'indirizzo per le notifiche non sia cambiato, e solo in quel caso lo aggiorna sul server. Mai in background.",
+            "Cosa si invia, e solo quando lo fai tu:",
           ],
-        },
-        {
-          heading: 'Tracking delle attività',
-          paragraphs: [
-            "Le sessioni che registri (anche con il timer live) in categorie come Lavoro, Lettura, Palestra, Film, Serie TV, Giochi, Podcast e Studio vengono salvate solo sul tuo dispositivo. Lo stesso vale per l'Agenda intelligente, la valutazione PerfectDay e la Timeline giornaliera: sono tutte calcolate localmente a partire dai tuoi dati, senza alcuna trasmissione esterna.",
-          ],
-        },
-        {
-          heading: 'Profilo, animali e veicoli',
-          paragraphs: [
-            'Le informazioni su animali domestici e veicoli (comprese le scadenze come bollo, assicurazione o abbonamenti) restano salvate localmente e vengono usate solo per mostrarti promemoria all\'interno dell\'app.',
-          ],
-        },
-        {
-          heading: 'Permessi',
           bullets: [
-            {
-              label: 'Notifiche',
-              text: 'usate per ricordarti promemoria, esami e scadenze (bollo, assicurazione, abbonamenti) e per mostrare la Live Activity/Dynamic Island della sessione in corso sulla lock screen.',
-            },
+            { text: "per le idee: il nickname che scegli, il titolo e il testo, i tuoi commenti;" },
+            { text: "per i problemi: la descrizione, il modello del telefono, la versione del sistema operativo e la versione dell'app (te li mostro prima dell'invio) e, se la aggiungi, un'immagine scelta dalla galleria. L'app la rimpicciolisce e la ricodifica prima di inviarla, così perde i dati nascosti della foto, come la posizione;" },
+            { text: "i voti e le segnalazioni che fai. Insieme al voto parte il tuo nickname, che serve solo a scrivere la notifica a chi ha proposto l'idea e non viene salvato;" },
+            { text: "se attivi le notifiche: l'indirizzo per le notifiche del telefono e quali avvisi vuoi ricevere;" },
+            { text: "un codice casuale che il server assegna al telefono alla prima azione, per riconoscere le tue richieste e i tuoi voti senza un account. Sul telefono resta dentro l'app e non entra nei file di esportazione; sul server se ne conserva solo una versione trasformata (hash), da cui non si risale al codice." },
           ],
         },
         {
-          heading: 'Nessun account',
           paragraphs: [
-            "Non è richiesta alcuna registrazione, nessun account e nessun login per usare l'app.",
+            "Cosa è privato: le segnalazioni di problemi le vediamo solo tu e io (e i telefoni che uso per rispondere). Nessun altro utente le vede, né sa che esistono. Modello del telefono, sistema e immagine li vedo solo io: a te nella scheda non vengono mostrati di nuovo. Uno screenshot può contenere i tuoi dati: guarda cosa mostra prima di allegarlo.",
+            "Cosa è pubblico: le idee e i loro commenti sono visibili a tutti gli utenti dell'app, con il nickname e una sigla anonima ricavata dal codice del telefono, che serve a chi vuole nascondere tutto ciò che scrive un autore. I voti si vedono come totale. Chi ha proposto un'idea, se ha le notifiche attive, riceve il nickname di chi l'ha votata per i primi voti (poi solo i traguardi: 5, 10, 25 voti…); il server non lo conserva.",
+            "Notifiche: sono facoltative e si attivano solo se lo scegli (dopo il primo invio o da Impostazioni → Notifiche). Avvisano quando cambia lo stato di una tua richiesta, quando lo sviluppatore risponde, quando qualcuno commenta o vota una tua idea e quando un'idea che hai votato va in lavorazione o viene realizzata. Per mandarle il server conserva l'indirizzo per le notifiche del telefono, legato al codice del telefono; lo cancella quando le spegni o quando il telefono non lo riconosce più. Le notifiche passano dal servizio di Expo (650 Industries, Inc., Stati Uniti), che le consegna tramite il servizio di notifiche di Apple su iPhone e Firebase Cloud Messaging di Google su Android: il loro testo contiene il titolo della richiesta, il nickname di chi ha votato o commentato, il testo del commento e la risposta dello sviluppatore (anche quella a una segnalazione privata).",
+            "Non scrivere dati personali — nome e cognome, email, numero di telefono, indirizzi — né nel nickname né nei testi: tutto quello che invii come idea o commento diventa pubblico. Il servizio respinge da sé email, numeri di telefono e collegamenti.",
+            "Moderazione: un filtro automatico respinge le parole offensive. Chiunque può segnalare un contenuto, che dopo poche segnalazioni viene nascosto finché non lo controllo. Io posso nascondere o cancellare richieste e commenti, cambiarne lo stato e rispondere pubblicamente.",
+            "Indirizzo IP: come ogni collegamento a internet, ogni richiesta porta con sé l'indirizzo IP del telefono. Il server non lo salva: lo usa solo per limitare quante azioni si possono fare in un giorno dalla stessa rete, contro gli abusi. Conserva invece un valore calcolato dall'indirizzo insieme alla data e a una chiave segreta, così lo stesso indirizzo dà un valore diverso ogni giorno; con IPv6 il calcolo usa la rete, non l'indirizzo esatto. Questi contatori si cancellano il giorno dopo, e le copie di sicurezza automatiche del database li tengono al massimo altri 7 giorni. Chi avesse la chiave potrebbe in teoria risalire a un indirizzo IPv4 provandoli tutti: la chiave è custodita sul server e non serve ad altro.",
+            "Conservazione: puoi cancellare quando vuoi le tue idee, insieme ai loro commenti e voti, dalla scheda «Le mie», i tuoi commenti con una pressione lunga e le tue segnalazioni di problemi scorrendo la riga in «Segnala un problema». L'immagine di un problema si cancella appena lo chiudo. Le richieste chiuse — fatte, rifiutate o doppioni — si cancellano da sole 12 mesi dopo la chiusura. Se disinstalli l'app il codice del telefono va perso e da lì non puoi più cancellarle: scrivimi indicando quali sono e lo faccio io.",
+            "Il server è un servizio di Cloudflare, Inc. (Stati Uniti), che lo gestisce per mio conto come responsabile del trattamento. Il database è in Europa, ma Cloudflare può trattare i dati anche fuori dall'Unione europea, con le garanzie previste dal Regolamento europeo indicate nel suo accordo sul trattamento dei dati.",
+            "Base giuridica: la tua scelta di usare questa funzione; per l'indirizzo IP, il legittimo interesse a evitare abusi.",
+          ],
+        },
+        {
+          heading: "3. Posizione",
+          paragraphs: [
+            "L'app chiede la posizione solo quando tocchi «Salva parcheggio», e solo mentre la stai usando. Le coordinate servono a ricordarti dove hai lasciato il veicolo: restano sul dispositivo e si cancellano quando rimuovi il parcheggio. Non c'è alcun tracciamento continuo, né in background.",
+            "La scheda del parcheggio mostra una mappina attorno al punto salvato: per disegnarla il dispositivo scarica le mattonelle della mappa dal fornitore di sistema (Apple su iPhone, Google su Android), che riceve quindi la zona da mostrare. Lo stesso vale se tocchi «Apri in Mappe»: da lì in poi si applica l'informativa di chi fornisce le mappe.",
+          ],
+        },
+        {
+          heading: "4. Notifiche",
+          paragraphs: [
+            "I promemoria e gli avvisi di fine sessione sono notifiche locali, programmate dal dispositivo. Il loro contenuto non passa da alcun server. Le sole notifiche push sono quelle di Richieste e segnalazioni, descritte nella sezione 2.",
+          ],
+        },
+        {
+          heading: "5. Export, import e condivisione",
+          paragraphs: [
+            "L'esportazione crea un file sul tuo dispositivo. Se poi lo condividi — un'email, un servizio cloud, un altro telefono — la destinazione la scegli tu, e da lì in poi quei dati seguono le regole del servizio che hai scelto. L'importazione legge un file che indichi tu e non manda niente all'esterno.",
+          ],
+        },
+        {
+          heading: "6. Quando l'app apre qualcosa fuori",
+          paragraphs: [
+            "L'app esce da sé solo su tua richiesta, in questi casi:",
+          ],
+          bullets: [
+            { text: "«Aiuto e idee» e «Segnala un problema» aprono Richieste e segnalazioni (sezione 2). Se il servizio non si raggiunge, propongono un'email all'assistenza precompilata con versione dell'app, piattaforma e data di installazione, e nessun dato che riguarda le tue attività. Decidi tu se inviarla, e cosa aggiungere." },
+            { text: "I crediti dell'icona aprono il sito di Flaticon nel browser." },
+            { text: "Un allegato o un indirizzo che hai messo in un promemoria apre l'app corrispondente." },
+          ],
+        },
+        {
+          heading: "7. Acquisti",
+          paragraphs: [
+            "L'app non contiene acquisti. Se in futuro ne avrà, i pagamenti saranno gestiti da Apple o Google: i dati di pagamento non passeranno mai da Balance Life.",
+          ],
+        },
+        {
+          heading: "8. Cancellazione",
+          paragraphs: [
+            "Puoi eliminare attività e contenuti dall'app (Impostazioni → Gestione dei dati, e il Cestino per il recupero). Disinstallando l'app il database locale viene rimosso dal dispositivo insieme a essa. Non essendoci copie remote del diario, non c'è nient'altro da cancellare altrove. Fanno eccezione le richieste e i commenti che hai inviato: si cancellano come spiegato nella sezione 2.",
+          ],
+        },
+        {
+          heading: "9. I tuoi diritti",
+          paragraphs: [
+            "Poiché i dati del diario non lasciano il dispositivo, non li tratto io: accesso, correzione, esportazione e cancellazione li eserciti direttamente dentro l'app. Delle richieste e dei commenti inviati sono io il titolare: puoi cancellarli dall'app, oppure scrivermi per vederli, correggerli o cancellarli. Non sapendo chi li ha scritti, per trovarli mi servono il titolo o il testo. Se mi scrivi, tratterò il tuo indirizzo email e quello che mi racconti per il solo tempo necessario a risponderti. Puoi rivolgerti al Garante per la protezione dei dati personali se ritieni che qualcosa non vada.",
+          ],
+        },
+        {
+          heading: "10. Modifiche",
+          paragraphs: [
+            "Se il comportamento dell'app cambierà, questa informativa cambierà con esso, e la data qui sotto lo dirà.",
+            "Ultimo aggiornamento: 2 dicembre 2026.",
           ],
         },
       ],
       contact: {
-        heading: 'Contatti',
-        text: 'Per qualsiasi domanda su questa informativa:',
+        heading: "Contatti",
+        text: "Per qualsiasi domanda su questa informativa:",
         email: 'ammapp.help@gmail.com',
       },
     },
     en: {
-      title: 'Privacy Policy — Balance Life',
-      lastUpdated: 'Last updated: 23 June 2026',
+      title: "Privacy Policy — Balance Life",
+      lastUpdated: "Last updated: December 2, 2026",
       intro:
-        'Balance Life is a daily-life management app that brings together activity tracking, weekly planning, and personal goal evaluation. Your privacy is a priority: the app runs entirely on your device and does not collect any personal data.',
+        "Balance Life is an activity diary that works on your device. The only exception is Requests and reports, the page where you suggest new features and report problems. This policy explains which data the app handles and, above all, where that data stays.",
       sections: [
         {
-          heading: 'No data collection',
+          heading: "1. Your data stays on the device",
           paragraphs: [
-            'Balance Life does not collect, send, or share any personal data. There are no servers: the app makes no network connection to transmit your data. We do not use any third-party analytics, tracking, advertising, or crash-reporting tools.',
+            "Everything you enter — activities, schedules, notes, books, TV shows, films, games, podcasts, exercises, work shifts, goals, reminders, vehicles, pets, your name — is saved in a local database inside the app. That data is not sent to me or to anyone else. The app connects to a server only for Requests and reports, and sends only what that feature needs: what you write there and, if you turn on notifications, the address to receive them (section 2).",
+            "There is no account, no sign-up, and no analytics or advertising tracking. The app does not profile you and does not create identifiers to follow you across apps or websites.",
+            "If you have a paired Apple Watch with the Balance Life app installed, the iPhone sends it a summary of the day, the week, the reminders and the current session, and the watch sends back to the iPhone the commands you give from there (start, pause, stop, mark as done). The exchange happens directly between your two devices over Apple's system connection (WatchConnectivity), without going through any Balance Life server.",
+            "On iPhone, Balance Life keeps a copy of your work sessions — only day, job name and duration, with no notes or places — in an area of the device shared with Conti, another app by the same developer, so that Conti can work out how much you have earned if you install it. The copy does not leave the device; if Conti is not installed it stays there and nobody reads it.",
+            "If device backup is on (iCloud or Google), the app's copy is included in that backup along with the rest of the phone. It is handled by the operating system under Apple's or Google's terms, not by Balance Life.",
           ],
         },
         {
-          heading: 'Where your data stays',
+          heading: "2. Requests and reports",
           paragraphs: [
-            "Activities, goals, weekly schedules, your library, pets, and vehicles are stored only locally, in a database on your phone. They stay on your device and never leave your phone.",
+            "From Settings (the bug-shaped button) you can suggest new features, report problems, and vote on and comment on other people's requests. It is the only part of the app that uses a server, and it sends nothing from your diary. It connects when you use those pages and, if you have already used them, when you open Settings, to check whether there is a new reply to your requests. If you turn on notifications, when the app opens it also checks that the notification address has not changed, and only in that case updates it on the server. Never in the background.",
+            "What is sent, and only when you do it:",
           ],
-        },
-        {
-          heading: 'Activity tracking',
-          paragraphs: [
-            "Sessions you log (including with the live timer) across categories like Work, Reading, Gym, Movies, TV Shows, Games, Podcasts, and Study are saved only on your device. The same applies to the smart Agenda, PerfectDay evaluation, and daily Timeline: they are all computed locally from your own data, with no data ever sent anywhere.",
-          ],
-        },
-        {
-          heading: 'Profile, pets, and vehicles',
-          paragraphs: [
-            'Information about pets and vehicles (including deadlines such as road tax, insurance, or subscriptions) stays stored locally and is used only to show you reminders within the app.',
-          ],
-        },
-        {
-          heading: 'Permissions',
           bullets: [
-            {
-              label: 'Notifications',
-              text: 'used to remind you of reminders, exams, and deadlines (road tax, insurance, subscriptions), and to show the Live Activity/Dynamic Island for the ongoing session on the lock screen.',
-            },
+            { text: "for ideas: the nickname you choose, the title and text, your comments;" },
+            { text: "for problems: the description, the phone model, the operating system version and the app version (shown to you before sending) and, if you add one, an image chosen from your gallery. The app shrinks and re-encodes it before sending, so it loses the photo's hidden data, such as location;" },
+            { text: "the votes and reports you make. A vote also carries your nickname, which is used only to write the notification to the person who suggested the idea and is not stored;" },
+            { text: "if you turn on notifications: the phone's notification address and which alerts you want to receive;" },
+            { text: "a random code that the server assigns to the phone on your first action, to recognise your requests and votes without an account. On the phone it stays inside the app and is not included in export files; the server keeps only a transformed version of it (a hash), from which the code cannot be recovered." },
           ],
         },
         {
-          heading: 'No account',
           paragraphs: [
-            'No registration, account, or login is required to use the app.',
+            "What is private: only you and I (and the phones I use to reply) see problem reports. No other user sees them or knows they exist. Only I see the phone model, system and image: they are not shown to you again in the report. A screenshot may contain your data: check what it shows before attaching it.",
+            "What is public: ideas and their comments are visible to all users of the app, with the nickname and an anonymous tag derived from the phone's code, which lets people hide everything an author writes. Votes are shown as a total. The person who suggested an idea, if they have notifications on, receives the nickname of whoever voted for it for the first votes (then only milestones: 5, 10, 25 votes…); the server does not keep it.",
+            "Notifications: they are optional and are turned on only if you choose to (after your first submission or from Settings → Notifications). They tell you when one of your requests changes status, when the developer replies, when someone comments on or votes for one of your ideas, and when an idea you voted for goes in progress or is done. To send them, the server keeps the phone's notification address, linked to the phone's code; it deletes it when you turn them off or when the phone no longer recognises it. Notifications go through the Expo service (650 Industries, Inc., United States), which delivers them through Apple's notification service on iPhone and Google's Firebase Cloud Messaging on Android: their text contains the request title, the nickname of whoever voted or commented, the comment text and the developer's reply (including the one to a private report).",
+            "Do not write personal data — first and last name, email, phone number, addresses — in the nickname or in the texts: everything you send as an idea or comment becomes public. The service itself rejects emails, phone numbers and links.",
+            "Moderation: an automatic filter rejects offensive words. Anyone can report content, which is hidden after a few reports until I check it. I can hide or delete requests and comments, change their status and reply publicly.",
+            "IP address: like any internet connection, every request carries the phone's IP address. The server does not store it: it uses it only to limit how many actions can be taken in a day from the same network, against abuse. Instead it keeps a value calculated from the address together with the date and a secret key, so the same address gives a different value every day; with IPv6 the calculation uses the network, not the exact address. These counters are deleted the next day, and the database's automatic backups keep them for at most 7 more days. Someone with the key could in theory work back to an IPv4 address by trying them all: the key is kept on the server and is used for nothing else.",
+            "Retention: you can delete your ideas at any time, together with their comments and votes, from the \"Mine\" tab, your comments with a long press, and your problem reports by swiping the row in \"Report a problem\". A problem's image is deleted as soon as I close it. Closed requests — done, declined or duplicates — are deleted automatically 12 months after closing. If you uninstall the app the phone's code is lost and you can no longer delete them from there: write to me saying which ones and I will do it.",
+            "The server is a service of Cloudflare, Inc. (United States), which runs it on my behalf as data processor. The database is in Europe, but Cloudflare may also process data outside the European Union, with the safeguards required by the GDPR set out in its data processing agreement.",
+            "Legal basis: your choice to use this feature; for the IP address, the legitimate interest in preventing abuse.",
+          ],
+        },
+        {
+          heading: "3. Location",
+          paragraphs: [
+            "The app asks for your location only when you tap \"Save parking\", and only while you are using it. The coordinates are used to remember where you left your vehicle: they stay on the device and are deleted when you remove the parking spot. There is no continuous tracking, and none in the background.",
+            "The parking card shows a small map around the saved point: to draw it, the device downloads the map tiles from the system provider (Apple on iPhone, Google on Android), which therefore receives the area to be shown. The same applies if you tap \"Open in Maps\": from then on the privacy policy of the map provider applies.",
+          ],
+        },
+        {
+          heading: "4. Notifications",
+          paragraphs: [
+            "Reminders and end-of-session alerts are local notifications, scheduled by the device. Their content does not go through any server. The only push notifications are those of Requests and reports, described in section 2.",
+          ],
+        },
+        {
+          heading: "5. Export, import and sharing",
+          paragraphs: [
+            "Exporting creates a file on your device. If you then share it — an email, a cloud service, another phone — you choose the destination, and from then on that data follows the rules of the service you chose. Importing reads a file you pick and sends nothing outside.",
+          ],
+        },
+        {
+          heading: "6. When the app opens something outside",
+          paragraphs: [
+            "The app leaves itself only at your request, in these cases:",
+          ],
+          bullets: [
+            { text: "\"Help and ideas\" and \"Report a problem\" open Requests and reports (section 2). If the service cannot be reached, they offer a pre-filled email to support with the app version, platform and install date, and nothing about your activities. You decide whether to send it and what to add." },
+            { text: "The icon credits open the Flaticon website in the browser." },
+            { text: "An attachment or an address you put in a reminder opens the corresponding app." },
+          ],
+        },
+        {
+          heading: "7. Purchases",
+          paragraphs: [
+            "The app contains no purchases. If it ever does, payments will be handled by Apple or Google: payment details will never pass through Balance Life.",
+          ],
+        },
+        {
+          heading: "8. Deletion",
+          paragraphs: [
+            "You can delete activities and content in the app (Settings → Data management, and the Bin for recovery). Uninstalling the app removes the local database from the device along with it. Since there are no remote copies of the diary, there is nothing else to delete anywhere else. The exceptions are the requests and comments you sent: they are deleted as explained in section 2.",
+          ],
+        },
+        {
+          heading: "9. Your rights",
+          paragraphs: [
+            "Because your diary data never leaves the device, I do not process it: you exercise access, correction, export and deletion directly in the app. I am the controller of the requests and comments you sent: you can delete them in the app, or write to me to see, correct or delete them. Since I do not know who wrote them, I need the title or the text to find them. If you write to me, I will process your email address and what you tell me only for as long as needed to reply. You can contact the Italian Data Protection Authority (Garante per la protezione dei dati personali) if you believe something is wrong.",
+          ],
+        },
+        {
+          heading: "10. Changes",
+          paragraphs: [
+            "If the app's behavior changes, this policy will change with it, and the date below will say so.",
+            "Last updated: December 2, 2026.",
           ],
         },
       ],
       contact: {
-        heading: 'Contact',
-        text: 'For any questions about this policy:',
+        heading: "Contact",
+        text: "For any questions about this policy:",
         email: 'ammapp.help@gmail.com',
       },
     },

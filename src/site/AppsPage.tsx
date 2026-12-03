@@ -63,7 +63,7 @@ const SHOWCASE: AppShowcase[] = [
       { it: 'Libri, serie TV e allenamenti con i loro dettagli', en: 'Books, TV shows and workouts with their details' },
       { it: 'Obiettivi e orari settimanali', en: 'Weekly goals and schedules' },
       { it: 'Trends per settimana, mese e anno', en: 'Trends by week, month and year' },
-      { it: '100% offline, nessun account', en: '100% offline, no account' },
+      { it: 'Funziona offline, nessun account', en: 'Works offline, no account' },
     ],
   },
 ]

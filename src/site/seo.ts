@@ -26,7 +26,7 @@ export const SEO: Record<string, Seo> = {
   },
   'balancelife/features': {
     title: 'Balance Life | La tua giornata, in equilibrio',
-    description: 'Lettura, palestra, lavoro, serie, studio: registra ciò che fai, pianifica ciò che conta e guarda dove va il tuo tempo. 100% offline, nessun account.',
+    description: 'Lettura, palestra, lavoro, serie, studio: registra ciò che fai, pianifica ciò che conta e guarda dove va il tuo tempo. Funziona offline, nessun account.',
     app: { name: 'Balance Life', iosAppId: '6789879676', category: 'LifestyleApplication' },
   },
   insieme: {
@@ -35,7 +35,7 @@ export const SEO: Record<string, Seo> = {
   },
   'airportshift/privacy': { title: 'Privacy | AirportShift', description: 'Informativa sulla privacy di AirportShift: quali dati tratta, dove restano e come si cancellano.' },
   'airportshift/support': { title: 'Assistenza | AirportShift', description: 'Domande frequenti e contatti per AirportShift.' },
-  'balancelife/privacy': { title: 'Privacy | Balance Life', description: 'Informativa sulla privacy di Balance Life: niente cloud, niente account, i dati restano sul telefono.' },
+  'balancelife/privacy': { title: 'Privacy | Balance Life', description: 'Informativa sulla privacy di Balance Life: quali dati tratta, dove restano e come si cancellano.' },
   'balancelife/support': { title: 'Assistenza | Balance Life', description: 'Domande frequenti e contatti per Balance Life.' },
   'resoconto/privacy': { title: 'Privacy | Resoconto', description: 'Informativa sulla privacy di Resoconto.' },
   'resoconto/support': { title: 'Assistenza | Resoconto', description: 'Domande frequenti e contatti per Resoconto.' },
