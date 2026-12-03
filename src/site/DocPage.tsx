@@ -38,7 +38,8 @@ export function DocPage({
             <ul>
               {section.bullets.map((b, k) => (
                 <li key={k}>
-                  <strong>{b.label}:</strong> {b.text}
+                  {b.label && <strong>{b.label}: </strong>}
+                  {b.text}
                 </li>
               ))}
             </ul>

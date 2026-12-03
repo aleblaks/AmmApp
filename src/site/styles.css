@@ -183,7 +183,7 @@ ul { margin: 8px 0; padding-left: 20px; }
 li { margin: 6px 0; }
 
 .updated { color: var(--muted); font-size: 0.88rem; margin-top: 0; }
-.intro { margin-top: 18px; color: var(--fg); }
+.intro { margin-top: 18px; color: var(--fg); white-space: pre-line; }
 .muted { color: var(--muted); }
 .small { font-size: 0.9rem; }
 .ln { display: block; }

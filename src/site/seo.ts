@@ -33,7 +33,7 @@ export const SEO: Record<string, Seo> = {
     title: 'Balance Life e AirportShift insieme | AmmApp',
     description: 'Chi lavora con Aviation Service può portare i turni di AirportShift in Balance Life: lavoro, allenamenti e letture sulla stessa pagina, senza che i dati lascino il telefono.',
   },
-  'airportshift/privacy': { title: 'Privacy | AirportShift', description: 'Informativa sulla privacy di AirportShift: nessun account, nessun server, i turni restano sul telefono.' },
+  'airportshift/privacy': { title: 'Privacy | AirportShift', description: 'Informativa sulla privacy di AirportShift: quali dati tratta, dove restano e come si cancellano.' },
   'airportshift/support': { title: 'Assistenza | AirportShift', description: 'Domande frequenti e contatti per AirportShift.' },
   'balancelife/privacy': { title: 'Privacy | Balance Life', description: 'Informativa sulla privacy di Balance Life: niente cloud, niente account, i dati restano sul telefono.' },
   'balancelife/support': { title: 'Assistenza | Balance Life', description: 'Domande frequenti e contatti per Balance Life.' },
