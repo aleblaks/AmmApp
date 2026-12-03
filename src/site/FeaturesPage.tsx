@@ -213,7 +213,7 @@ const PAGES: Record<string, AppPage> = {
     ],
     privacy: {
       title: { it: 'I tuoi turni restano\nsul tuo telefono.', en: 'Your shifts stay\non your phone.' },
-      desc: { it: 'Nessun account, nessun server, nessuna connessione. Anche la condivisione passa solo da un QR, da telefono a telefono.', en: 'No account, no server, no connection. Even sharing goes through a QR only, phone to phone.' },
+      desc: { it: 'Nessun account, e per leggere i turni non serve internet. La condivisione col collega passa da un QR, da telefono a telefono.', en: 'No account, and no internet needed to read your shifts. Sharing with a colleague goes through a QR, phone to phone.' },
     },
     end: {
       title: { it: 'AS, per chi lavora con AS.', en: 'AS, for people who work with AS.' },

@@ -37,8 +37,8 @@ const SHOWCASE: AppShowcase[] = [
     accent: '#0a84ff',
     shot: 'as-hero',
     tagline: {
-      it: 'I tuoi turni Aviation Service, dal PDF al calendario. Tutto in locale, niente server.',
-      en: 'Your Aviation Service shifts, from PDF to calendar. Fully on-device, no servers.',
+      it: 'I tuoi turni Aviation Service, dal PDF al calendario. I turni restano sul telefono.',
+      en: 'Your Aviation Service shifts, from PDF to calendar. Your shifts stay on your phone.',
     },
     features: [
       { it: 'Importa i turni dal PDF', en: 'Import shifts from PDF' },
@@ -77,8 +77,8 @@ export function Apps() {
         <h1>{t({ it: 'Le nostre app', en: 'Our apps' })}</h1>
         <p className="apps-page-sub">
           {t({
-            it: 'Due app, per iPhone e Android. Nessun account, nessun server.',
-            en: 'Two apps, for iPhone and Android. No account, no server.',
+            it: 'Due app, per iPhone e Android. Nessun account, nessun tracciamento.',
+            en: 'Two apps, for iPhone and Android. No account, no tracking.',
           })}
         </p>
       </section>

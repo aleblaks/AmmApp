@@ -44,7 +44,7 @@ const DOORS: Door[] = [
 
 const ZERO: Bi[] = [
   { it: 'Zero account.', en: 'Zero accounts.' },
-  { it: 'Zero server.', en: 'Zero servers.' },
+  { it: 'Zero pubblicità.', en: 'Zero ads.' },
   { it: 'Zero tracciamento.', en: 'Zero tracking.' },
 ]
 
@@ -60,8 +60,8 @@ export function Landing() {
           </h1>
           <p className="ld-sub">
             {t({
-              it: 'Un piccolo laboratorio indipendente. Niente account, niente server: i tuoi dati non escono mai.',
-              en: 'A small independent studio. No accounts, no servers: your data never leaves.',
+              it: 'Un piccolo laboratorio indipendente. Niente account, niente tracciamento: turni e giornate restano con te.',
+              en: 'A small independent studio. No accounts, no tracking: your shifts and your days stay with you.',
             })}
           </p>
           <div className="ld-cta">
@@ -100,8 +100,8 @@ export function Landing() {
         </p>
         <p className="fx-desc">
           {t({
-            it: 'Ogni app funziona offline. Quello che scrivi resta tuo, e basta.',
-            en: 'Every app works offline. What you write stays yours, period.',
+            it: 'Ogni app funziona offline. I turni e le giornate che registri restano tuoi, e basta.',
+            en: 'Every app works offline. The shifts and days you record stay yours, period.',
           })}
         </p>
       </section>

@@ -65,7 +65,7 @@ export function Layout({ children }: { children: ReactNode }) {
         <div className="site-footer-inner">
           <div className="ft-brand">
             <TLink to="/" className="brand"><img src={AmmAppIcon} alt="" className="brand-mark" /><span>AmmApp</span></TLink>
-            <p>{t({ it: 'App per iPhone e Android che funzionano senza account e senza server.', en: 'Apps for iPhone and Android that work with no account and no server.' })}</p>
+            <p>{t({ it: 'App per iPhone e Android che funzionano senza account e anche offline.', en: 'Apps for iPhone and Android that work with no account, even offline.' })}</p>
           </div>
           <nav className="ft-links" aria-label={t({ it: 'Pagine', en: 'Pages' })}>
             <span className="ft-head">{t({ it: 'Le app', en: 'The apps' })}</span>
