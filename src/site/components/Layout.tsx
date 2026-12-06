@@ -8,7 +8,7 @@ const PRIVACY = Object.entries(SEO)
   .filter(([path]) => path.endsWith('/privacy'))
   .map(([path, seo]) => ({ to: `/${path}`, name: seo.title.split(' | ')[1] }))
 import { ThemeSwitch } from './ThemeSwitch'
-import AmmAppIcon from "../../AmmAppIcon/AmmAppIcone.png"
+import AmmAppIcon from "../../AmmAppIcon/AmmAppIcon-Dark.png"
 
 const MAIL = 'ammapp.help@gmail.com'
 
