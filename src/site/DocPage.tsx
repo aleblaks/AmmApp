@@ -19,11 +19,6 @@ export function DocPage({
 
   return (
     <main className="page doc" lang={lang}>
-      <div className="doc-meta">
-        <span className="chip">{entry.appName}</span>
-        <span className="chip">{entry.packageId}</span>
-      </div>
-
       <h1>{doc.title}</h1>
       <p className="updated">{doc.lastUpdated}</p>
       <p className="intro">{doc.intro}</p>

@@ -16,7 +16,6 @@ export interface PrivacyDoc {
 
 export interface AppPrivacy {
   appName: string
-  packageId: string
   docs: Record<LangCode, PrivacyDoc>
 }
 
@@ -27,7 +26,6 @@ export const langLabels: Record<LangCode, string> = {
 
 const airportshift: AppPrivacy = {
   appName: 'AirportShift',
-  packageId: 'com.aleblaks.TurniAeroporto',
   docs: {
     it: {
       title: "Informativa sulla Privacy — AirportShift",
@@ -308,7 +306,6 @@ const airportshift: AppPrivacy = {
 
 const balancelife: AppPrivacy = {
   appName: 'Balance Life',
-  packageId: 'com.AmmApp.Balance_Life',
   docs: {
     it: {
       title: "Informativa sulla Privacy — Balance Life",
@@ -525,7 +522,6 @@ const balancelife: AppPrivacy = {
 
 const resoconto: AppPrivacy = {
   appName: 'Resoconto',
-  packageId: 'com.aleblaks.Resoconto',
   docs: {
     it: {
       title: 'Informativa sulla Privacy — Resoconto',
@@ -638,7 +634,6 @@ export const privacyData: Record<string, AppPrivacy> = {
 
 const airportshiftSupport: AppPrivacy = {
   appName: 'AirportShift',
-  packageId: 'com.aleblaks.TurniAeroporto',
   docs: {
     it: {
       title: 'Assistenza — AirportShift',
@@ -719,7 +714,6 @@ const airportshiftSupport: AppPrivacy = {
 
 const balancelifeSupport: AppPrivacy = {
   appName: 'Balance Life',
-  packageId: 'com.AmmApp.Balance_Life',
   docs: {
     it: {
       title: 'Assistenza — Balance Life',
@@ -816,7 +810,6 @@ const balancelifeSupport: AppPrivacy = {
 
 const resocontoSupport: AppPrivacy = {
   appName: 'Resoconto',
-  packageId: 'com.aleblaks.Resoconto',
   docs: {
     it: {
       title: 'Assistenza — Resoconto',

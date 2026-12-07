@@ -648,8 +648,6 @@ a:hover .fx-more .material-symbols-outlined { translate: 6px 0; }
 .doc h2 { padding-top: 26px; margin-top: 30px; border-top: 1px solid var(--line-soft); }
 .doc ul li strong { color: var(--fg-strong); }
 .doc a { text-decoration: underline; text-decoration-color: color-mix(in srgb, currentColor 40%, transparent); }
-.doc-meta { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
-.chip { background: var(--surface-2); color: var(--muted); padding: 3px 10px; border-radius: 999px; font-size: 0.78rem; }
 
 /* ---------- Apertura da QR / rinvio allo store ---------- */
 
