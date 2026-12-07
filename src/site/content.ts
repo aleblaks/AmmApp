@@ -308,7 +308,7 @@ const airportshift: AppPrivacy = {
 
 const balancelife: AppPrivacy = {
   appName: 'Balance Life',
-  packageId: 'com.aleblaks.balancelife',
+  packageId: 'com.AmmApp.Balance_Life',
   docs: {
     it: {
       title: "Informativa sulla Privacy — Balance Life",
@@ -719,7 +719,7 @@ const airportshiftSupport: AppPrivacy = {
 
 const balancelifeSupport: AppPrivacy = {
   appName: 'Balance Life',
-  packageId: 'com.aleblaks.balancelife',
+  packageId: 'com.AmmApp.Balance_Life',
   docs: {
     it: {
       title: 'Assistenza — Balance Life',

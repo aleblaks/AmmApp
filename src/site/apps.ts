@@ -27,9 +27,9 @@ export const apps: Record<string, AppEntry> = {
     store: {
       scheme: 'balancelife',
       importPath: 'b',
-      androidPackage: 'com.aleblaks.balancelife',
+      androidPackage: 'com.AmmApp.Balance_Life',
       iosAppId: '6789879676',
-      androidComingSoon: true,
+      androidComingSoon: false,
     },
   },
 }
